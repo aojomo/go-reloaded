@@ -8,14 +8,14 @@ import (
 )
 
 
-
+// hexadecimal (base-16) (X 16)
 func Hexadecimal(sentence string) string {
 	newSlice := strings.Split(sentence, " ")
 
 	for i := 0; i < len(newSlice); i++ {
 		if newSlice[i] == "(hex)" && i > 0 {
 
-			//this code converts the value into integer
+			//this code converts the value into integer (16 - hexadecimal, 64 - bit size)
 			value, err := strconv.ParseInt(newSlice[i-1], 16, 64)
 			if err != nil {
 				fmt.Println(err)
@@ -47,6 +47,7 @@ func Binary(sentence string) string {
 	return strings.Join(newSlice, " ")
 }
 
+// converts number written in hex to decimal
 func newWay(sentence string) {
 	//Converted to slice
 	newSentence := strings.Split(string(sentence), " ")
@@ -69,7 +70,7 @@ func newWay(sentence string) {
 
 }
 
-
+//hexadecimal into a normal decimal number. func oldway, numbr already in hexadecimal before converting to decimal number
 func oldWay(sentence string) {
 
 	marker := "(hex)"

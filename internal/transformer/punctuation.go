@@ -3,7 +3,7 @@ package transformer
 import (
 	"strings"
 )
-
+// This makes sure punctuation are glued to the word before them (e.g , . ! ?)
 func Punc(sentence string) string {
 	//We have to convert everything to runes to pick them character by character
 	runes := []rune(sentence)
@@ -56,6 +56,7 @@ func Punc(sentence string) string {
 
 }
 
+// It checks if a character is a punctuation mark
 func isPunc(r rune) bool {
 	switch r {
 	case '.', ',', '!', '?', ':':
@@ -65,6 +66,7 @@ func isPunc(r rune) bool {
 	}
 }
 
+// This function fixes spacing around quoted words
 func PuncQuote(sentence string) string {
 	runes := []rune(sentence)
 

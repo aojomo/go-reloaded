@@ -17,72 +17,72 @@ The tool can automatically:
 
 Every "(hex)" converts the previous word from hexadecimal to decimal. 
 Example: 
-Input: 1E (hex) files were added 
-Output: 30 files were added 
+sample: 1E (hex) files were added 
+result: 30 files were added 
 
 ### 2. Binary Conversion 
 
 Every "(bin)" converts the previous word from binary to decimal. 
 Example: 
-Input: It has been 10 (bin) years 
-Output: It has been 2 years 
+sample: It has been 10 (bin) years 
+result: It has been 2 years 
 
 ### 3. Uppercase Conversion 
 
 "(up)" converts the previous word to uppercase. 
 Example: 
-Input: Ready, set, go (up) ! 
-Output: Ready, set, GO! 
+sample: Ready, set, go (up) ! 
+result: Ready, set, GO! 
 
 ### 4. Lowercase Conversion 
 
 "(low)" converts the previous word to lowercase. 
 Example: 
-Input: I should stop SHOUTING (low) 
-Output: I should stop shouting 
+sample: I should stop SHOUTING (low) 
+result: I should stop shouting 
 
 ### 5. Capitalization 
 
 "(cap)" capitalizes the previous word. 
 Example: 
-Input: welcome to the brooklyn bridge (cap) 
-Output: welcome to the brooklyn Bridge 
+sample: welcome to the brooklyn bridge (cap) 
+result: welcome to the brooklyn Bridge 
 
 ### 6. Punctuation Formatting 
 
 The punctuation marks . , ! ? : ; are placed correctly next to the previous word and spaced from the next word. 
 Example: 
-Input: I was sitting over there ,and then BAMM !! 
-Output: I was sitting over there, and then BAMM!! 
+sample: I was sitting over there ,and then BAMM !! 
+result: I was sitting over there, and then BAMM!! 
 
 ### 7. Quotation Formatting 
 
 Words inside single quotation marks are formatted without spaces. 
 Example: 
-Input: I am exactly how they describe me: ' awesome ' 
-Output: I am exactly how they describe me: 'awesome' 
+sample: I am exactly how they describe me: ' awesome ' 
+result: I am exactly how they describe me: 'awesome' 
 
 ### 8. Article Correction 
 
 Every instance of 'a' becomes 'an' if the next word begins with a vowel or 'h'. 
 Example: 
-Input: There is a amazing rock 
-Output: There is an amazing rock 
+sample: There is a amazing rock 
+result: There is an amazing rock 
 
 ### Usage 
 
 Run the program with: 
-go run . input.txt output.txt 
+go run . sample.txt result.txt 
  
-input.txt: file containing the original text 
-output.txt: file where the processed text will be saved 
+sample.txt: file containing the original text 
+result.txt: file where the processed text will be saved 
 
 ### Example 
 
-Input: 
+sample: 
 Simply add 42 (hex) and 10 (bin) and you will see the result. 
  
-Output: 
+result: 
 Simply add 66 and 2 and you will see the result. 
 
 ### Technologies Used 
